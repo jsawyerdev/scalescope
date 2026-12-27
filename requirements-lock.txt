@@ -17,7 +17,7 @@ colorlog==6.12.0
 coreforecast==0.0.20
 duckdb==2.0.1
 durationpy==0.12
-fastapi==0.168.2
+fastapi==0.168.4
 formulaic==1.2.2
 frozenlist==1.8.0
 fsspec==2026.9.0
@@ -47,16 +47,16 @@ packaging==26.4
 pandas==3.1.2
 pathspec==1.1.1
 patsy==1.0.3
-platformdirs==4.15.1
+platformdirs==4.16.0
 pluggy==1.7.0
 polars==2.2.0
 polars-runtime-32==2.2.0
 prometheus-client==0.27.0
 propcache==0.5.4
-pyarrow==26.0.1
+pyarrow==27.0.0
 pydantic==2.14.4
 pydantic-core==2.50.5
-pygments==2.21.0
+pygments==2.21.1
 pytest==9.2.0
 python-dateutil==4.0.0
 python-dotenv==1.2.4
@@ -70,7 +70,7 @@ scikit-learn==1.10.0
 scipy==1.18.1
 six==1.17.0
 sqlalchemy==2.1.10
-starlette==1.10.0
+starlette==1.11.2
 statsforecast==2.1.1
 statsmodels==0.15.0
 threadpoolctl==3.8.0
